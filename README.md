@@ -5,6 +5,9 @@
 </div>  
 
 <p align="center">
+  <a href="https://docs.google.com/gview?url=https://raw.githubusercontent.com/debojit94333/debojit94333/main/Debojit_Roy_resume.pdf" target="_blank">
+  <img src="https://img.shields.io/badge/Resume-008080?logo=readthedocs&logoColor=white" />
+  </a>
   <a href="https://github.com/debojit94333" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" />
   </a>
